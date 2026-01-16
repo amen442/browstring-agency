@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valeur Ajoutée - bowstring agency</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader" id="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 0.75rem;">
+                        <img src="./files/image/logo.png" alt="bowstring agency" class="logo-image">
+                        <h1>bowstring agency</h1>
+                    </a>
+                </div>
+                <nav class="navbar">
+                    <ul class="nav-menu">
+                        <li><a href="index.html#accueil" class="nav-link">Accueil</a></li>
+                        <li><a href="services.html" class="nav-link">Services</a></li>
+                        <li><a href="gallery.html" class="nav-link">Galerie</a></li>
+                        <li><a href="about.html" class="nav-link">À propos</a></li>
+                        <li><a href="value.html" class="nav-link active">Valeur</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero Section -->
+    <section class="page-hero">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <h1 class="page-hero-title">Notre Valeur Ajoutée</h1>
+            <p class="page-hero-subtitle">Des résultats mesurables pour des événements réussis</p>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="value-intro">
+        <div class="container">
+            <div class="value-intro-content">
+                <h2 class="section-title">Performance & Résultats</h2>
+                <p class="reveal-text">
+                    Chez bowstring agency, nous croyons que le succès d'un événement se mesure par des résultats concrets. Notre approche data-driven nous permet de suivre la performance de chaque événement que nous organisons et de fournir à nos clients des insights actionnables pour optimiser leurs futurs événements.
+                </p>
+                <p class="reveal-text">
+                    Découvrez ci-dessous les indicateurs clés de performance qui témoignent de notre expertise et de notre engagement envers l'excellence. Ces métriques reflètent notre capacité à créer des expériences mémorables tout en maximisant le retour sur investissement pour nos clients.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- KPIs Dashboard Section -->
+    <section class="kpis-dashboard">
+        <div class="container">
+            <h2 class="section-title">Indicateurs Clés de Performance</h2>
+            <div class="kpis-grid">
+                <div class="kpi-card">
+                    <div class="kpi-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                    </div>
+                    <div class="kpi-content">
+                        <h3 class="kpi-label">Événements Organisés</h3>
+                        <div class="kpi-value" data-target="6">0</div>
+                        <p class="kpi-description">Événements réussis depuis notre création</p>
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <div class="kpi-content">
+                        <h3 class="kpi-label">Participants Totaux</h3>
+                        <div class="kpi-value" data-target="7000">0</div>
+                        <p class="kpi-description">Personnes ayant assisté à nos événements</p>
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                        </svg>
+                    </div>
+                    <div class="kpi-content">
+                        <h3 class="kpi-label">Score de Satisfaction</h3>
+                        <div class="kpi-value" data-target="95">0</div>
+                        <span class="kpi-unit">%</span>
+                        <p class="kpi-description">Taux de satisfaction moyen de nos clients</p>
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="12" y1="1" x2="12" y2="23"></line>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                    </div>
+                    <div class="kpi-content">
+                        <h3 class="kpi-label">Chiffre d'Affaires</h3>
+                        <div class="kpi-value" data-target="0.25">0</div>
+                        <span class="kpi-unit">M TND</span>
+                        <p class="kpi-description">Volume d'affaires généré pour nos clients</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Charts Section -->
+    <section class="charts-section">
+        <div class="container">
+            <h2 class="section-title">Répartition par Type d'Événement</h2>
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <h3>Distribution des Événements</h3>
+                    <canvas id="eventTypeChart"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h3>Évolution Annuelle</h3>
+                    <canvas id="yearlyChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <h2 class="section-title">Autres Indicateurs de Performance</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="100">0</div>
+                    <span class="stat-unit">%</span>
+                    <h4>Taux de Réussite</h4>
+                    <p>Événements organisés sans incident majeur</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="4">0</div>
+                    <span class="stat-unit">h</span>
+                    <h4>Temps de Réponse Moyen</h4>
+                    <p>Délai moyen de réponse aux demandes clients</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="15">0</div>
+                    <span class="stat-unit">+</span>
+                    <h4>Partenaires de Confiance</h4>
+                    <p>Fournisseurs et prestataires certifiés</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="1">0</div>
+                    <span class="stat-unit">an</span>
+                    <h4>Années d'Expérience</h4>
+                    <p>D'expertise dans l'organisation d'événements</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="value-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Prêt à créer votre événement inoubliable ?</h2>
+                <p>Contactez-nous dès aujourd'hui pour discuter de vos besoins et découvrir comment nous pouvons transformer votre vision en réalité avec des résultats mesurables.</p>
+                <a href="contact.html" class="cta-button"><span>Contactez-nous pour votre événement</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>bowstring agency</h3>
+                    <p>Votre partenaire pour des événements d'exception</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><strong>Email:</strong> contact@eventiatunisia.tn</p>
+                    <p><strong>Téléphone:</strong> +216 71 002 005</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 bowstring agency. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="value.js"></script>
+</body>
+</html>
